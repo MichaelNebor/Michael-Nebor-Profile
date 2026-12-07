@@ -15,6 +15,17 @@ Bloomberg Market Concepts Notes
 - Commodities [Download File]({{ site.baseurl }}/assets/docs/5 Commodities.docx)
 - Options [Download File]({{ site.baseurl }}/assets/docs/6 Options.docx)
 - Portfolio Management [Download File]({{ site.baseurl }}/assets/docs/7 Portfolio Management.docx)
+
+ECON 310: Monetary Policy (u)(instructor)
+
+- Chapter 1 Introducing Money and the Financial System [Download File]({{ site.baseurl }}/assets/docs/Chapter 1 Introducing Money and the Financial System.docx)
+- Chapter 2 Money and the Payments System [Download File]({{ site.baseurl }}/assets/docs/Chapter 2 Money and the Payments System.docx)
+- Chapter 3 Interest Rates and Rates of Return [Download File]({{ site.baseurl }}/assets/docs/Chapter 3 Interest Rates and Rates of Return.docx)
+- Chapter 4 Determining Interest Rates [Download File]({{ site.baseurl }}/assets/docs/Chapter 4 Determining Interest Rates.docx)
+- Chapter 5 The Risk Structure and Term Structure of Interest Rates [Download File]({{ site.baseurl }}/assets/docs/Chapter 5 The Risk Structure and Term Structure of Interest Rates.docx)
+- Chapter 6 The Stock Market, Information, and Financial Market Efficiency [Download File]({{ site.baseurl }}/assets/docs/Chapter 6 The Stock Market, Information, and Financial Market Efficiency.docx)
+- Chapter 7 Derivatives and Derivatives Markets [Download File]({{ site.baseurl }}/assets/docs/Chapter 7 Derivatives and Derivatives Markets.docx)
+- 
 # Research
 
 <h2 id="publications">Publications</h2>
