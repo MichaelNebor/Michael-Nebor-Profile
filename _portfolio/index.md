@@ -5,7 +5,15 @@ header:
 permalink: /portfolio/index.html
 ---
 
-
+# Projects
+Bloomberg Market Concepts Notes
+[Download File]({{ site.baseurl }}/assets/docs/1 Economic Indicators.docx)
+[Download File]({{ site.baseurl }}/assets/docs/2 Currencies.docx)
+[Download File]({{ site.baseurl }}/assets/docs/3 Fixed Income.docx)
+[Download File]({{ site.baseurl }}/assets/docs/4 Equities.docx)
+[Download File]({{ site.baseurl }}/assets/docs/5 Commodities.docx)
+[Download File]({{ site.baseurl }}/assets/docs/6 Options.docx)
+[Download File]({{ site.baseurl }}/assets/docs/7 Portfolio Management.docx)
 # Research
 
 <h2 id="publications">Publications</h2>
