@@ -1,7 +1,5 @@
 ---
 title: "Links"
-header:
-  image: /assets/images/niubanner2.png
 classes: wide
 permalink: /links/
 ---

@@ -2,13 +2,21 @@
 # Only the main Sass file needs front matter (the dashes are enough)
 ---
 
-$primary-color: #C8102E !default;
-$link-color: #C8102E !default;
-$link-color-hover: mix(#fff, $link-color, 25%) !default;
-$link-color-visited: mix(#000, $link-color, 25%) !default;
+$charcoal: #2b2b2b;
+$teal: #0f7c72;
+$primary-color: $teal !default;
+$link-color: $teal !default;
+$link-color-hover: mix(#000, $link-color, 25%) !default;
+$link-color-visited: $link-color !default;
 
 @charset "utf-8";
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
+.masthead { border-bottom: 3px solid $teal; }
+.greedy-nav .site-title { color: $charcoal; }
+.greedy-nav .visible-links a { color: #333; }
+.greedy-nav .visible-links a:before { background: $teal; }
+.page__content h1, .page__content h2, .page__content h3 { color: $charcoal; }
+.author__name { color: $charcoal; }

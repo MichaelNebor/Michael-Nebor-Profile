@@ -33,7 +33,7 @@ plugins:
 # Build settings
 markdown: kramdown
 remote_theme: "mmistakes/minimal-mistakes@4.26.2"
-minimal_mistakes_skin: "contrast"
+minimal_mistakes_skin: "default"
 
 # settings for author profile
 author:
