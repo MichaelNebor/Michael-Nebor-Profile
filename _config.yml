@@ -45,18 +45,6 @@ author:
   linkedin: "michael-nebor-9192b8119"
 
 
-# # comments by disqus
-#comments:
-  #provider: "disqus"
-  #disqus:
-    #shortname: "pwills-com"
-
-#analytics:
-  #provider: "google"
-  #google:
-    #tracking_id: "UA-116208936-1"
-
-
 # pagination for blog page
 paginate: 10 # number of posts to show
 paginate_path: /page:num/
