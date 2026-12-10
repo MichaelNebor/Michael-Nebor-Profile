@@ -1,12 +1,8 @@
 ---
 title: " "
-header:
-  image: /assets/images/niubanner.png
 ---
 
 # Welcome​
-
-<img src="https://github.com/MichaelNebor/Michael-Nebor-Profile/blob/master/assets/images/Nebor_Michael_ProfilePicture.jpg?raw=true" width="50%" hspace="20" align="right">
 
 I'm a quantitative analyst at Wintrust Financial, where I develop credit loss (CECL), capital stress testing, and mortgage valuation models. My work spans the full model lifecycle, from data reconciliation and back-testing to implementation and presenting results to management. I've also modernized legacy SAS and VBA models in Python and built an XGBoost model to improve commercial loan risk ratings.
 
