@@ -5,27 +5,16 @@ permalink: /teaching/
 ---
 
 
-### Northern Illinois University (Graduate Teaching Assistant)
-- ECON 260: Principles of Micro (u)
-- ECON 261: Principles of Macro (u)(head TA)
-- ECON 310: Monetary Policy (u)(instructor)
-- ECON 361: Intermediate Macro (u)
-- ECON 340: Financial Economics (u)
-- ECON 386: Environmental Economics (u)
-- ECON 390: Basic Econometrics and Economic Applications (u)
-- ECON 492: Research Methods in Economics (u honors)
-- ECON 584: Financial Derivatives (g)
-- ECON 590: Economic Statistics and Econometrics (g)
-- ECON 661: Macroeconomic Analysis 1 (g)
-- ECON 690: Econometrics 1 (g)
-- ECON 793: Financial and Time-Series Econometrics (g)
-  
-### Guest Lectures
- - MATH 535: Numerical Analysis (Fall 2023)  
-    - Guest lecture on the topic of the Euler equation
--  ECON 798: Economics Graduate Colloquium (Spring 2024)  
-    - Presented my job market research paper to NIU Economics department
--  Missouri Valley Economic Association Annual Conference (October 2025)
-    - Presented my job market research paper
- 
-   
+### Instructor of Record, Northern Illinois University (Summer 2025)
+- ECON 310: Monetary Policy (undergraduate). Designed and delivered the course, including lecture notes (see Notes on the [Ph.D. Research]({{ site.baseurl }}/portfolio/#notes) page).
+
+### Graduate Teaching Assistant, Northern Illinois University (2020–2025)
+Supported 13 undergraduate and graduate courses, including head TA for Principles of Macroeconomics.
+
+- **Undergraduate:** Principles of Microeconomics · Principles of Macroeconomics (head TA) · Intermediate Macroeconomics · Financial Economics · Environmental Economics · Basic Econometrics · Research Methods in Economics (honors)
+- **Graduate:** Financial Derivatives · Economic Statistics and Econometrics · Macroeconomic Analysis 1 · Econometrics 1 · Financial and Time-Series Econometrics
+
+### Presentations and Guest Lectures
+- Missouri Valley Economic Association Annual Conference: presented Ph.D. research (October 2025)
+- NIU Economics Graduate Colloquium: presented Ph.D. research (Spring 2024)
+- MATH 535: Numerical Analysis: guest lecture on the Euler equation (Fall 2023)

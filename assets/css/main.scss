@@ -20,3 +20,4 @@ $link-color-visited: $link-color !default;
 .greedy-nav .visible-links a:before { background: $teal; }
 .page__content h1, .page__content h2, .page__content h3 { color: $charcoal; }
 .author__name { color: $charcoal; }
+.page__title, .page__title a { color: $charcoal; text-decoration: none; }
