@@ -1,6 +1,6 @@
 # Configs
 
-title: "Michael's Profile"
+title: "Michael Nebor"
 name: "Profile for Michael Nebor"
 email: 
 url: "https://MichaelNebor.github.io"
@@ -39,7 +39,7 @@ minimal_mistakes_skin: "contrast"
 author:
   name   : "Michael Nebor, Ph.D."
   avatar : "/assets/images/Nebor_Michael_ProfilePicture.jpg"
-  bio    : "My name is Michael Nebor, I am a researcher with a Ph.D. in Financial Economics and Econometrics from Northern Illinois University. I am looking for an academic research position."
+  bio    : "Ph.D. in Economics (Financial Economics & Econometrics) from Northern Illinois University, with experience as a bank quantitative analyst and university instructor. I build financial, forecasting, and risk models using econometrics, machine learning, and simulation."
   location: "Naperville, Illinois"
   github : 
   linkedin: "michael-nebor-9192b8119"
