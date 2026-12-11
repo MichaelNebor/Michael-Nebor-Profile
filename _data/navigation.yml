@@ -2,8 +2,6 @@
 main:
   - title: "Home"
     url: /
-  - title: "Curriculum Vitae"
-    url: "/assets/docs/Michael_Nebor_CV.pdf"
   - title: "Resume"
     url: "/assets/docs/Michael_Nebor_Resume.pdf"
   - title: "Portfolio"
