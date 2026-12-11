@@ -1,9 +1,10 @@
 ---
+title: "Portfolio"
 classes: wide
 permalink: /portfolio/index.html
 ---
 
-<h1 id="phd-research">Ph.D. Research</h1>
+<h2 id="phd-research">Ph.D. Research</h2>
 
 Completed as part of my doctoral work at Northern Illinois University (2020–2025).
 
@@ -13,7 +14,7 @@ Keywords: DCC, SVR, GJR-GARCH, Portfolio Allocation, Forecasting
 **Covariance Matrix Forecasting Using Copula-Based Simulation** [Download File]({{ site.baseurl }}/assets/docs/Copula Paper 2.16.2025.pdf)  
 Keywords: DCC, GJR-GARCH, Portfolio Allocation, Forecasting
 
-<h1 id="notes">Notes</h1>
+<h2 id="notes">Notes</h2>
 
 **Bloomberg Market Concepts**
 
