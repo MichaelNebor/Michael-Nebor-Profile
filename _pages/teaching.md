@@ -6,7 +6,7 @@ permalink: /teaching/
 
 
 ### Instructor of Record, Northern Illinois University (Summer 2025)
-- ECON 310: Monetary Policy (undergraduate). Designed and delivered the course, including lecture notes (see Notes on the [Ph.D. Research]({{ site.baseurl }}/portfolio/#notes) page).
+- ECON 310: Monetary Policy (undergraduate). Designed and delivered the course, including lecture notes (see Notes on the [Portfolio]({{ site.baseurl }}/portfolio/#notes) page).
 
 ### Graduate Teaching Assistant, Northern Illinois University (2020–2025)
 Supported 13 undergraduate and graduate courses, including head TA for Principles of Macroeconomics.
