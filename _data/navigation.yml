@@ -19,5 +19,7 @@ portfolio:
     children:
       - title: "Ph.D. Research"
         url: /portfolio/#phd-research
+      - title: "Data Analysis Projects"
+        url: /portfolio/#data-projects
       - title: "Notes"
         url: /portfolio/#notes

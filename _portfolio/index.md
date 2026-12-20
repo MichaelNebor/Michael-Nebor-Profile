@@ -14,6 +14,18 @@ Keywords: DCC, SVR, GJR-GARCH, Portfolio Allocation, Forecasting
 **Covariance Matrix Forecasting Using Copula-Based Simulation** [Download File]({{ site.baseurl }}/assets/docs/Copula Paper 2.16.2025.pdf)  
 Keywords: DCC, GJR-GARCH, Portfolio Allocation, Forecasting
 
+<h2 id="data-projects">Data Analysis Projects</h2>
+
+**Commercial diligence on a UK wholesaler: where is revenue going, and what is it worth to fix?**
+
+Revenue at an online gift wholesaler rose 1.8% to £9.35M between December 2009 to November 2010 and December 2010 to November 2011, but revenue from customers with a Customer ID fell £178K. The growth came from sales with no Customer ID. Customers mostly faded rather than left, by ordering less often, and the levers I sized to recover revenue total about £220K (2.4% of revenue), small next to the £2.06M lost at accounts that still buy. Built in Python from about 1.04 million invoice lines, with AI assistance.
+
+- Written guide (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Sales_Analysis_Guide.pdf)
+- Code and notebooks: [github.com/MichaelNebor/sales-analysis](https://github.com/MichaelNebor/sales-analysis)
+- Data: [Online Retail II, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+
+Keywords: Revenue Bridge, Retention, Customer Segmentation, Cross-Sell, Python
+
 <h2 id="notes">Notes</h2>
 
 **Bloomberg Market Concepts**
