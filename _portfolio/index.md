@@ -28,9 +28,9 @@ Keywords: Revenue Bridge, Retention, Price-Volume-Mix, Customer Segmentation, Cr
 
 <h2 id="pe-case-studies">Private Equity Case Study</h2>
 
-**What the price requires: a take-private deal tested against public information (Veritiv, CD&R, $170 a share, 2023)**
+**Veritiv take-private (CD&R, $170 a share, 2023): what the price requires**
 
-I ask three questions. What does the price require the business to deliver? What does the public record support? What is the gap, and what is the buyer betting on? I built a returns model from the proxy statement and filings, set the buyer's plan against the company's own history, and priced a sponsor case of my own to find the most I would pay for a 20% return. The sponsor case supports about $149 a share, $20.90 (12.3%) below the price, because the plan needs a 9.1% EBITDA margin against a 7.2% best year on record. The 20% is a benchmark I chose, taken from the midpoint of the bank's range in the proxy, and the gap is a bid ceiling on public information, not a claim that the buyer overpaid. Built in Excel with AI assistance, from public filings only.
+Veritiv was taken private by CD&R in 2023 for $170 a share. Using the proxy statement and filings, I tested what that price requires. For the buyer's plan to earn a 20% return, EBITDA margin has to reach 9.1% by 2027, against a best year on record of 7.2%. If I keep management's revenue but let margin rise only at its recent pace, the most I would pay is about $149 a share, $20.90 (12.3%) below the price. That is a bid ceiling on public information, not a claim that CD&R overpaid, because a buyer with access to management may see more. The 20% return is my own benchmark, the midpoint of the range in the bank's analysis. Built in Excel from public filings, with AI assistance.
 
 - Written case study (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Investment_Write_Up.pdf)
 - Excel model [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Credibility_Model.xlsx)
