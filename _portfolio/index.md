@@ -16,7 +16,7 @@ Keywords: DCC, GJR-GARCH, Portfolio Allocation, Forecasting
 
 <h2 id="data-projects">Data Analysis Projects</h2>
 
-**Commercial diligence on a UK wholesaler: where is revenue going, and what is it worth to fix?**
+**Customer retention and revenue bridge for a UK wholesaler**
 
 Revenue at an online gift wholesaler rose 1.8% to £9.35M between December 2009 to November 2010 and December 2010 to November 2011, but revenue from customers with a Customer ID fell £178K. The growth came from sales with no Customer ID. Customers mostly faded rather than left, by ordering less often: identified customers bought 9.5% fewer units, and a shift toward higher-priced products held revenue up. The levers I sized to recover revenue total about £220K (2.4% of revenue), small next to the £2.06M lost at accounts that still buy. Built in Python from about 1.04 million invoice lines, with AI assistance.
 
