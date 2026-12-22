@@ -30,9 +30,9 @@ Keywords: Revenue Bridge, Retention, Price-Volume-Mix, Customer Segmentation, Cr
 
 **Veritiv take-private (CD&R, $170 a share, 2023): what the price requires**
 
-Veritiv was taken private by CD&R in 2023 for $170 a share. Using the proxy statement and filings, I tested what that price requires. For the buyer's plan to earn a 20% return, EBITDA margin has to reach 9.1% by 2027, against a best year on record of 7.2%. If I keep management's revenue but let margin rise only at its recent pace, the most I would pay is about $149 a share, $20.90 (12.3%) below the price. That is a bid ceiling on public information, not a claim that CD&R overpaid, because a buyer with access to management may see more. The 20% return is my own benchmark, the midpoint of the range in the bank's analysis. Built in Excel from public filings, with AI assistance.
+Veritiv was taken private by CD&R in 2023 for $170 a share. Before comparing with the real deal, I formed my own view from the proxy statement and filings: the most a 20% return supports, and the least the board would likely accept. I then tested both against the actual bids and process. If margin improves only at its recent pace, the most I would pay is about $149 a share ($157 if transaction costs match the bank's assumption), against $170. Management's plan reaches 20% only at a margin of about 9.1%, against a best year on record of 7.2%. My recommendation is to fund diligence on the margin rather than approve the bid at $170. This is an analysis on public information, not a claim that CD&R overpaid, since a buyer with management access may see more. Built in Excel from public filings, with AI assistance.
 
-- Written case study (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Investment_Write_Up.pdf)
+- Bid decision write-up (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Bid_Decision_Write_Up.pdf)
 - Excel model [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Credibility_Model.xlsx)
 
 Keywords: LBO, Take-Private, Sponsor Case, Credibility Tests, Leverage, Valuation, Excel
