@@ -16,9 +16,9 @@ Keywords: DCC, GJR-GARCH, Portfolio Allocation, Forecasting
 
 <h2 id="data-projects">Data Analysis Projects</h2>
 
-**Sales analysis demo: what is behind flat revenue?**
+**Sales Analysis Project: UK gift wholesaler**
 
-This project shows how I would analyze a company's sales for a private equity buyer, using about one million invoice lines from a UK gift wholesaler. Revenue was nearly flat, up 1.8% to £9.35M, but a revenue waterfall shows £2.9M of gains and £3.1M of losses underneath. Identified customers spent £178K less, and sales with no Customer ID rose £341K. Last year's customers produced 80% of their earlier revenue, which left about £1.6M to refill just to stay level. The levers I sized could recover about £220K (2.4% of revenue), using assumed success rates. I would not treat this as a stable business until management explains the unidentified sales and why its largest declining accounts buy less. Built in Python, with AI assistance.
+This project shows how I would review a company's sales before a private equity investment, using about one million invoice lines from a UK gift wholesaler. Revenue was nearly flat, up 1.8% to £9.35M, but a revenue waterfall shows £2.9M of gains and £3.1M of losses underneath. Identified customers spent £178K less, and sales with no Customer ID rose £341K. Last year's customers produced 80% of their earlier revenue, which left about £1.6M to refill just to stay level. The levers I sized could recover about £189K to £220K, using assumed success rates. I would advise getting answers about the unidentified sales, the largest declining customers and the second-half improvement before taking any action on the company. Built in Python, with AI assistance.
 
 - Written guide (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Sales_Analysis_Guide.pdf)
 - Code and notebooks: [github.com/MichaelNebor/sales-analysis](https://github.com/MichaelNebor/sales-analysis)
