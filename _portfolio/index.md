@@ -28,11 +28,11 @@ Keywords: Revenue Waterfall, Retention, Price-Volume-Mix, Customer Segmentation,
 
 <h2 id="pe-case-studies">Private Equity Case Study</h2>
 
-**Veritiv take-private (CD&R, $170 a share, 2023): what the price requires**
+**Veritiv Take-Private Project (CD&R, $170 a share, 2023)**
 
-Veritiv was taken private by CD&R in 2023 for $170 a share. Before comparing with the real deal, I formed my own view from the proxy statement and filings: the most a 20% return supports, and the least the board would likely accept. I then tested both against the actual bids and process. If margin improves only at its recent pace, the most I would pay is about $149 to $157 a share, depending on how much was borrowed, against $170. Management's plan reaches 20% only at a margin of about 9.1%, against a best year on record of 7.2%. My recommendation is to fund diligence on the margin rather than approve the bid at $170. This is an analysis on public information, not a claim that CD&R overpaid, since a buyer with management access may see more. Built in Excel from public filings, with AI assistance.
+This project shows how I would evaluate a buyout for a private equity investor. CD&R took Veritiv, a packaging distributor, private in 2023 for $170 a share. Using public filings and my own Excel model, I asked three questions. What is the least the board would likely accept? About $162 to $172 a share. What is the most a buyer could pay for a 20% annual return? About $149 to $157 in my base case, while reaching 20% at $170 would take management's plan, with EBITDA margins rising from 7.4% to 9.1%. How does that compare with the actual deal? The only other bidder offered $145 to $150. I would not pay $170 on public information alone, but I cannot say whether it was right for CD&R, which had information I did not. Built in Excel from public filings, with AI assistance.
 
-- Bid decision write-up (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Bid_Decision_Write_Up.pdf)
+- Written report (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Bid_Decision_Write_Up.pdf)
 - Excel model [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Credibility_Model.xlsx)
 
 Keywords: LBO, Take-Private, Sponsor Case, Credibility Tests, Leverage, Valuation, Excel
