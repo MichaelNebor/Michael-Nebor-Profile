@@ -5,6 +5,7 @@ name: "Profile for Michael Nebor"
 email: 
 url: "https://MichaelNebor.github.io"
 baseurl: "/Michael-Nebor-Profile"
+copyright_url: "https://michaelnebor.github.io/Michael-Nebor-Profile/"
 repository: "MichaelNebor/Michael-Nebor-Profile"
 header:
 image: /assets/images/Nebor_Michael_ProfilePicture.jpg
