@@ -16,21 +16,21 @@ Keywords: DCC, GJR-GARCH, Portfolio Allocation, Forecasting
 
 <h2 id="data-projects">Data Analysis Projects</h2>
 
-**Customer retention and revenue bridge for a UK wholesaler**
+**Sales analysis demo: what is behind flat revenue?**
 
-Revenue at an online gift wholesaler rose 1.8% to £9.35M between December 2009 to November 2010 and December 2010 to November 2011, but revenue from customers with a Customer ID fell £178K. The growth came from sales with no Customer ID. Customers mostly faded rather than left, by ordering less often: identified customers bought 9.5% fewer units, and a shift toward higher-priced products held revenue up. The levers I sized to recover revenue total about £220K (2.4% of revenue), small next to the £2.06M lost at accounts that still buy. Built in Python from about 1.04 million invoice lines, with AI assistance.
+This project shows how I would analyze a company's sales for a private equity buyer, using about one million invoice lines from a UK gift wholesaler. Revenue was nearly flat, up 1.8% to £9.35M, but a revenue waterfall shows £2.9M of gains and £3.1M of losses underneath. Identified customers spent £178K less, and sales with no Customer ID rose £341K. Last year's customers produced 80% of their earlier revenue, which left about £1.6M to refill just to stay level. The levers I sized could recover about £220K (2.4% of revenue), using assumed success rates. I would not treat this as a stable business until management explains the unidentified sales and why its largest declining accounts buy less. Built in Python, with AI assistance.
 
 - Written guide (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Sales_Analysis_Guide.pdf)
 - Code and notebooks: [github.com/MichaelNebor/sales-analysis](https://github.com/MichaelNebor/sales-analysis)
 - Data: [Online Retail II, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 
-Keywords: Revenue Bridge, Retention, Price-Volume-Mix, Customer Segmentation, Cross-Sell, Python
+Keywords: Revenue Waterfall, Retention, Price-Volume-Mix, Customer Segmentation, Cross-Sell, Python
 
 <h2 id="pe-case-studies">Private Equity Case Study</h2>
 
 **Veritiv take-private (CD&R, $170 a share, 2023): what the price requires**
 
-Veritiv was taken private by CD&R in 2023 for $170 a share. Before comparing with the real deal, I formed my own view from the proxy statement and filings: the most a 20% return supports, and the least the board would likely accept. I then tested both against the actual bids and process. If margin improves only at its recent pace, the most I would pay is about $149 a share, against $170. Management's plan reaches 20% only at a margin of about 9.1%, against a best year on record of 7.2%. My recommendation is to fund diligence on the margin rather than approve the bid at $170. This is an analysis on public information, not a claim that CD&R overpaid, since a buyer with management access may see more. Built in Excel from public filings, with AI assistance.
+Veritiv was taken private by CD&R in 2023 for $170 a share. Before comparing with the real deal, I formed my own view from the proxy statement and filings: the most a 20% return supports, and the least the board would likely accept. I then tested both against the actual bids and process. If margin improves only at its recent pace, the most I would pay is about $149 to $157 a share, depending on how much was borrowed, against $170. Management's plan reaches 20% only at a margin of about 9.1%, against a best year on record of 7.2%. My recommendation is to fund diligence on the margin rather than approve the bid at $170. This is an analysis on public information, not a claim that CD&R overpaid, since a buyer with management access may see more. Built in Excel from public filings, with AI assistance.
 
 - Bid decision write-up (what I found and how) [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Bid_Decision_Write_Up.pdf)
 - Excel model [Download File]({{ site.baseurl }}/assets/docs/Nebor_Veritiv_Credibility_Model.xlsx)
